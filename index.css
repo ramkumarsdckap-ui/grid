@@ -1,0 +1,58 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    grid-template-areas: 
+    'one two thr'
+    'one fiv thr'
+    'fou fiv six';
+    height: 400px;
+    width:50%;
+    gap: 10px;
+    padding: 10px;
+    margin: auto;
+    border: 5px solid rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);    
+    border-radius: 10px;
+
+}
+
+body{
+    background-color: rgb(5, 44, 78);
+}
+
+.one{
+    grid-area: one;
+    background-image: url(grid1.jpg);
+    background-size: cover;
+}
+
+.two{
+    grid-area: two;
+    background-image: url(grid2.png);
+    background-size: cover;
+}
+
+.thr{
+    grid-area: thr;
+    background-image: url(grid3.jpg);
+    background-size: cover;
+}
+
+.fou{
+    grid-area: fou;
+    background-image: url(grid4.jpg);
+    background-size: cover;
+}
+
+.fiv{
+    grid-area: fiv;
+    background-image: url(grid5.jpg);
+    background-size: cover;
+}
+
+.six{
+    grid-area: six;
+    background-image: url(grid6.png);
+    background-size: cover;
+}
